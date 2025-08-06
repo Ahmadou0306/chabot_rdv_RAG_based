@@ -1,0 +1,42 @@
+# 🐍 Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# 📦 Environnement virtuel
+venv/
+.env
+.env.*
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# 🧠 FAISS vector store
+#*.faiss
+#*.pkl
+#faiss_index/
+
+# 📄 Fichiers de données
+#*.docx
+#*.json
+#rdv_chunks_cleaned.json
+
+# 🚫 Jetons d'accès (ne jamais versionner)
+*.key
+*.pem
+*token*
+*secret*
+
+# 🧪 Logs & fichiers temporaires
+*.log
+*.tmp
+*.swp
+
+# ⚙️ VS Code
+.vscode/
+
+# 💡 Autres
+.DS_Store
+Thumbs.db
